@@ -72,7 +72,7 @@ Check out the results in action:
 
 ## 📬 Contact Us
 
-Have questions or ideas? Email us at [dharanitharan2410@gmail.com](mailto:your-dharanitharan2410@gmail.com) or connect via the project repository.
+Have questions or ideas? Email us at [dharanitharan2410@gmail.com](mailto:your-Dharankishore4@gmail.com) or connect via the project repository.
 
 ---
 
