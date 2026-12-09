@@ -1,0 +1,8 @@
+Flask==3.0.3
+gunicorn==21.2.0
+MarkupSafe==2.1.5
+vaderSentiment==3.3.2
+nltk==3.9.1
+scikit-learn==1.5.2
+requests==2.32.3
+
